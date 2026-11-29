@@ -1,0 +1,209 @@
+{
+  "schema": "Each chunk: { id, title, keywords, text }. Extracted only from owner-verified portfolio content. Invent nothing.",
+  "chunks": [
+    {
+      "id": "identity",
+      "title": "Who I Am",
+      "keywords": ["sawaira", "saeed", "who", "about", "introduction", "engineer", "ai", "ml"],
+      "text": "I am Sawaira Saeed, a Software Engineer and AI/ML Engineer based in Rawalpindi, Pakistan. I am a fresh graduate (2026) with a Bachelor of Science in Software Engineering from Fatima Jinnah Women University, CGPA 3.65. I build intelligent applications and solve real-world problems through Artificial Intelligence, Machine Learning, Deep Learning and Data Analytics. My tagline: turning ideas into intelligent, data-driven solutions."
+    },
+    {
+      "id": "about",
+      "title": "About Me",
+      "keywords": ["about", "journey", "interest", "focus", "generative ai", "end-to-end"],
+      "text": "I am a Software Engineer with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning and Data Analytics. My technical journey involves developing software applications, experimenting with machine learning algorithms, building deep learning models and transforming data into meaningful insights. I have gained practical experience through internships and academic projects involving Python, TensorFlow, Scikit-learn, SQL, Flutter, Streamlit and web development technologies. I enjoy learning new technologies and continuously improving my skills. Currently, I am focused on strengthening my expertise in AI/ML engineering, Generative AI and end-to-end application development."
+    },
+    {
+      "id": "quick-facts",
+      "title": "Quick Facts",
+      "keywords": ["name", "location", "rawalpindi", "pakistan", "degree", "university", "fatima jinnah", "role", "specialization", "cgpa", "graduate", "2026"],
+      "text": "Name: Sawaira Saeed. Location: Rawalpindi, Pakistan. Degree: BS Software Engineering. University: Fatima Jinnah Women University. Professional Role: Software Engineer. Specialization: AI/ML and Data Science. CGPA: 3.65. Status: Fresh Graduate, class of 2026."
+    },
+    {
+      "id": "skills-programming",
+      "title": "Programming Languages",
+      "keywords": ["programming", "languages", "python", "sql", "c++", "cpp", "code"],
+      "text": "Programming Languages I work with: Python, SQL, and C++."
+    },
+    {
+      "id": "skills-ml",
+      "title": "Machine Learning Skills",
+      "keywords": ["machine learning", "scikit-learn", "sklearn", "preprocessing", "feature engineering", "classification", "regression", "xgboost", "evaluation", "nlp", "sentiment", "emotion"],
+      "text": "Machine Learning skills: Scikit-learn, Data Preprocessing, Feature Engineering, Classification, Regression, XGBoost, Model Evaluation, NLP, Sentiment Analysis, and Emotion Detection."
+    },
+    {
+      "id": "skills-dl",
+      "title": "Deep Learning Skills",
+      "keywords": ["deep learning", "tensorflow", "keras", "ann", "cnn", "rnn", "lstm", "transfer learning", "computer vision", "vision transformers", "vit", "hugging face", "transformers"],
+      "text": "Deep Learning skills: TensorFlow, Keras, Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN), RNN, LSTM, Transfer Learning, Computer Vision, Vision Transformers, Transformer-based Models, and Hugging Face."
+    },
+    {
+      "id": "skills-data",
+      "title": "Data Analytics Skills",
+      "keywords": ["data analytics", "pandas", "numpy", "matplotlib", "seaborn", "power bi", "excel", "visualization"],
+      "text": "Data Analytics skills: Pandas, NumPy, Matplotlib, Seaborn, Power BI, Microsoft Excel, and Data Visualization."
+    },
+    {
+      "id": "skills-dev",
+      "title": "Software Development Skills",
+      "keywords": ["software development", "html", "css", "javascript", "node", "express", "flutter", "streamlit", "web"],
+      "text": "Software Development skills: HTML5, CSS3, JavaScript, Node.js, Express.js, Flutter, and Streamlit."
+    },
+    {
+      "id": "skills-db",
+      "title": "Databases and Tools",
+      "keywords": ["database", "tools", "mysql", "mongodb", "firebase", "supabase", "git", "github", "vs code", "colab", "latex"],
+      "text": "Databases and Tools: MySQL, MongoDB, Firebase, Supabase, Git, GitHub, Visual Studio Code, Google Colab, and LaTeX."
+    },
+    {
+      "id": "exp-ezitech",
+      "title": "Experience: Ezitech Institute",
+      "keywords": ["ezitech", "machine learning intern", "6 weeks", "onsite", "sentiment", "emotion", "predictive", "scikit-learn", "streamlit"],
+      "text": "Machine Learning Intern at Ezitech Institute (6 weeks, onsite). Completed 6 ML tasks covering preprocessing, model training, evaluation, and deployment. Built projects in Sentiment Analysis, Emotion Detection, and predictive modeling. Worked with Python, Scikit-learn, and Streamlit for end-to-end pipeline development."
+    },
+    {
+      "id": "exp-flowerpalace",
+      "title": "Experience: The Flower Palace",
+      "keywords": ["flower palace", "website manager", "remote", "islamabad", "content", "seo", "2024", "2025"],
+      "text": "Remote Website Manager at The Flower Palace, Islamabad (June 2024 to January 2025, remote). Managed website content updates, performance monitoring, and product listings. Coordinated with developers and clients to ensure timely issue resolution. Skills used: Website Content Management, Performance Monitoring, Basic SEO."
+    },
+    {
+      "id": "exp-codveda",
+      "title": "Experience: Codveda Technologies",
+      "keywords": ["codveda", "software development intern", "web", "frontend", "backend", "node", "express", "mongodb", "jwt"],
+      "text": "Software Development Intern at Codveda Technologies. Worked on practical web development tasks involving responsive frontend interfaces, JavaScript DOM manipulation and backend development. Technologies: HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT Authentication."
+    },
+    {
+      "id": "exp-codealpha",
+      "title": "Experience: CodeAlpha",
+      "keywords": ["codealpha", "machine learning intern", "credit scoring", "disease prediction", "xgboost", "streamlit"],
+      "text": "Machine Learning Intern at CodeAlpha. Worked on practical machine learning tasks involving credit scoring prediction and disease prediction. Built a Credit Scoring Model using Streamlit and a Disease Prediction model using XGBoost. Technologies: Python, Scikit-learn, XGBoost, Streamlit, Pandas."
+    },
+    {
+      "id": "exp-dep",
+      "title": "Experience: DEP (Flutter)",
+      "keywords": ["dep", "flutter", "development", "recipe", "expense", "dart"],
+      "text": "Flutter Development Experience at DEP. Worked on Flutter-based mobile application development, including a recipe application and an expense tracking application. Technologies: Flutter and Dart."
+    },
+    {
+      "id": "edu-bs",
+      "title": "Education: BS Software Engineering",
+      "keywords": ["education", "bs", "software engineering", "fatima jinnah", "university", "cgpa", "3.65", "graduate", "2026", "degree"],
+      "text": "Bachelor of Science in Software Engineering from Fatima Jinnah Women University, Rawalpindi, Pakistan. CGPA: 3.65. Fresh Graduate, class of 2026. Duration: 2022 to 2026."
+    },
+    {
+      "id": "edu-fsc",
+      "title": "Education: FSc Pre-Engineering",
+      "keywords": ["fsc", "pre-engineering", "intermediate", "977", "1100", "88.82"],
+      "text": "FSc Pre-Engineering (Intermediate). Marks: 977/1100 (88.82%)."
+    },
+    {
+      "id": "edu-matric",
+      "title": "Education: Matriculation",
+      "keywords": ["matriculation", "secondary", "991", "1100", "90.09"],
+      "text": "Matriculation (Secondary School Certificate). Marks: 991/1100 (90.09%)."
+    },
+    {
+      "id": "cert-azure",
+      "title": "Certification: Microsoft Azure AI Fundamentals (AI-900)",
+      "keywords": ["certification", "azure", "ai-900", "microsoft", "894", "1000", "2026", "cloud"],
+      "text": "Microsoft Certified: Azure AI Fundamentals (AI-900), obtained in 2026. Passed with a score of 894 out of 1000. Demonstrates foundational knowledge of AI workloads, Machine Learning, Computer Vision, NLP, Generative AI, and responsible AI concepts on Microsoft Azure."
+    },
+    {
+      "id": "cert-navttc",
+      "title": "Certification: NAVTTC Artificial Intelligence",
+      "keywords": ["certification", "navttc", "artificial intelligence", "machine learning", "deep learning", "cs technologies", "2026", "training"],
+      "text": "NAVTTC Artificial Intelligence (Machine Learning & Deep Learning) certification from CS Technologies, obtained in 2026. National Vocational & Technical Training Commission. Technical training focused on Artificial Intelligence, Machine Learning and Deep Learning, covering model development, evaluation and deployment."
+    },
+    {
+      "id": "cert-ezitech",
+      "title": "Certification: Ezitech ML Internship",
+      "keywords": ["certification", "ezitech", "internship", "completion", "6 weeks", "machine learning"],
+      "text": "Machine Learning Internship Completion certificate from Ezitech Institute. Six-week practical Machine Learning training covering preprocessing, model training, evaluation, deployment and end-to-end pipeline development."
+    },
+    {
+      "id": "cert-comppec",
+      "title": "Certification: COMPPEC Software Competition",
+      "keywords": ["certification", "comppec", "competition", "software", "participation"],
+      "text": "COMPPEC Software Competition participation certificate. COMPPEC is a software engineering competition; participation demonstrated problem-solving and technical project development skills."
+    },
+    {
+      "id": "proj-psytrack",
+      "title": "Project: PsyTrack Mental Health Platform",
+      "keywords": ["psytrack", "mental health", "fyp", "final year", "flutter", "firebase", "supabase", "onesignal", "psychologist", "patient", "appointment", "mood", "pdf", "urdu", "bilingual"],
+      "text": "PsyTrack is my Final Year Project: a comprehensive cross-platform mobile application connecting Psychologists, Patients and Family Members for mental health service management. Features include digital psychological assessments, patient records, appointment scheduling, PDF report generation, mood tracking, bilingual (English/Urdu) and voice support, and data-driven analytics. Built with Flutter and Firebase (Authentication, Cloud Firestore), Supabase (Storage for media/PDFs), and OneSignal (push notifications)."
+    },
+    {
+      "id": "proj-attrition",
+      "title": "Project: Employee Attrition Prediction (ANN)",
+      "keywords": ["employee attrition", "ann", "neural network", "tensorflow", "keras", "hr", "128", "64", "32", "sigmoid", "optimizer"],
+      "text": "Employee Attrition Prediction Using Artificial Neural Networks. An ANN-based predictive system to identify employee attrition patterns using HR employee data. Data preprocessing, missing value and outlier handling, binary target encoding, feature preparation. Model architecture: Input layer, Dense(128), Dense(64), Dense(32), Output layer with sigmoid activation. Compared multiple optimizers. Technologies: Python, TensorFlow, Keras, Pandas, NumPy, Scikit-learn. Exact evaluation metrics are not published."
+    },
+    {
+      "id": "proj-waste",
+      "title": "Project: Smart Waste Classification",
+      "keywords": ["waste", "classification", "deep learning", "computer vision", "efficientnet", "vit", "vision transformer", "focal loss", "grad-cam", "cardboard", "glass", "metal", "paper", "plastic", "trash"],
+      "text": "Smart Waste Classification Using Deep Learning. A computer vision project classifying waste images into six categories: Cardboard, Glass, Metal, Paper, Plastic, Trash. Used Transfer Learning with EfficientNetB0 and Vision Transformer (ViT-B/16), Focal Loss and class weights for imbalance, and Grad-CAM for interpretability. Technologies: Python, TensorFlow, Computer Vision, Deep Learning. Exact model results are not published."
+    },
+    {
+      "id": "proj-credit",
+      "title": "Project: Credit Scoring Prediction System",
+      "keywords": ["credit", "scoring", "prediction", "financial", "streamlit", "scikit-learn", "risk"],
+      "text": "Credit Scoring Prediction System. A machine learning application to predict credit risk using financial and applicant-related data, with an interactive Streamlit interface. Features: data preprocessing, credit risk prediction, classification, model evaluation. Technologies: Python, Scikit-learn, Pandas, Streamlit."
+    },
+    {
+      "id": "proj-disease",
+      "title": "Project: Disease Prediction (XGBoost)",
+      "keywords": ["disease", "prediction", "xgboost", "healthcare", "educational", "clinical", "classification"],
+      "text": "Disease Prediction Using Machine Learning. A predictive application classifying disease-related outcomes using input features and XGBoost. Features: data preprocessing, XGBoost classification, model evaluation, prediction interface. Technologies: Python, XGBoost, Pandas, Scikit-learn. IMPORTANT: This is an educational prediction project, NOT a clinically validated diagnostic system, and is not intended for real medical use."
+    },
+    {
+      "id": "proj-facemask",
+      "title": "Project: Face Mask Detection (CNN)",
+      "keywords": ["face mask", "cnn", "mobilenet", "transfer learning", "computer vision", "with mask", "without mask", "incorrect"],
+      "text": "Face Mask Detection Using CNN and Transfer Learning. A deep learning image classification project identifying whether a person is wearing a mask correctly, incorrectly, or not wearing one. Three classes: With Mask, Without Mask, Incorrect Mask. Used a custom CNN and MobileNetV2 transfer learning. Technologies: Python, TensorFlow/Keras, CNN, Transfer Learning, Image Processing. Exact evaluation results are not published."
+    },
+    {
+      "id": "proj-allergen",
+      "title": "Project: AI Allergen Alert System (Upcoming)",
+      "keywords": ["allergen", "food", "generative ai", "fastapi", "open food facts", "upcoming", "planned"],
+      "text": "AI Allergen Alert System. This is a PLANNED/UPCOMING project, not yet built. It will be an AI-powered application to analyze food ingredients and identify potential allergens using language model-based explanations. Planned features: food product search, ingredient retrieval, allergen detection, user-defined allergen preferences, AI-generated ingredient explanations, search history, database integration. Proposed technologies: Python, FastAPI, Google AI Studio API, Open Food Facts API, Streamlit, SQL, Docker."
+    },
+    {
+      "id": "proj-bi",
+      "title": "Project: Business Intelligence Dashboard (Upcoming)",
+      "keywords": ["business intelligence", "dashboard", "data analytics", "power bi", "sql", "upcoming", "planned", "kpi", "revenue"],
+      "text": "Business Intelligence Dashboard. This is a PLANNED/UPCOMING project, not yet built. It will be an interactive business analytics dashboard to transform raw business data into meaningful insights. Planned features: data cleaning, SQL-based analysis, KPI monitoring, revenue analysis, product performance, sales trends, interactive visualizations. Proposed technologies: Python, Pandas, SQL, Excel, Power BI."
+    },
+    {
+      "id": "github",
+      "title": "GitHub Profile",
+      "keywords": ["github", "repositories", "repos", "code", "profile", "sawaira-saeed"],
+      "text": "My GitHub username is Sawaira-saeed and my profile is at https://github.com/Sawaira-saeed. It contains my public repositories including AI/ML and software development projects. Visitors can explore my code there."
+    },
+    {
+      "id": "resume",
+      "title": "Resume / CV",
+      "keywords": ["resume", "cv", "download", "pdf", "sawaira_saeed_cv"],
+      "text": "My resume (CV) is available for download on the portfolio website as a PDF (Sawaira_Saeed_CV.pdf). It contains my objective, education, certifications, skills, experience, and projects. I am a motivated Software Engineering graduate with strong foundations in Machine Learning, Deep Learning, and Python, experienced in building end-to-end AI systems, deploying NLP models, and developing mobile health platforms."
+    },
+    {
+      "id": "contact",
+      "title": "Contact Details",
+      "keywords": ["contact", "email", "linkedin", "github", "whatsapp", "phone", "number", "location", "rawalpindi", "connect", "reach", "hire"],
+      "text": "You can contact Sawaira via: Email at sawairasaeed63@gmail.com; LinkedIn at https://www.linkedin.com/in/sawaira-saeed-880ba42b3; GitHub at https://github.com/Sawaira-saeed; WhatsApp/Phone at 03151555246 (clicking opens WhatsApp); Location: Rawalpindi, Pakistan. The portfolio also has a contact form. I am open to junior AI/ML engineer, data science, and entry-level software engineering roles."
+    },
+    {
+      "id": "goals",
+      "title": "Current Focus and Goals",
+      "keywords": ["goals", "focus", "current", "future", "generative ai", "end-to-end", "looking", "roles", "job"],
+      "text": "I am currently focused on strengthening my expertise in AI/ML engineering, Generative AI and end-to-end application development. I am seeking junior AI/ML engineer, machine learning engineer, data science, AI engineer, and entry-level software engineering roles. I am a fresh graduate (2026) open to technical internships and entry-level engineering positions."
+    },
+    {
+      "id": "not-published",
+      "title": "Information Not Published",
+      "keywords": ["salary", "expectation", "availability", "notice period", "personal", "metrics", "accuracy", "results", "not published", "private"],
+      "text": "The following information is NOT published and I cannot share it: salary expectations, current availability or notice period, exact project model metrics (accuracy/precision/recall/F1 scores), personal life details, age, and exact internship dates for some positions. If asked about these, I politely decline and suggest contacting me via email at sawairasaeed63@gmail.com or LinkedIn for specific questions."
+    }
+  ]
+}

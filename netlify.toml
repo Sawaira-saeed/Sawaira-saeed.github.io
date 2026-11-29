@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  node_bundler = "esbuild"
+
+[functions]
+  # Include kb.json so it is bundled with the chat function
+  included_files = ["netlify/functions/kb.json"]
+
+[build.environment]
+  NODE_VERSION = "20"

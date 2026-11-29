@@ -1,0 +1,14 @@
+{
+  "name": "sawaira-portfolio-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAG-based AI chatbot for Sawaira Saeed's portfolio (Netlify Function + widget)",
+  "scripts": {
+    "build:embeddings": "node --env-file=.env build-embeddings.mjs",
+    "dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}

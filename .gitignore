@@ -1,0 +1,13 @@
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Netlify
+.netlify/
+
+# OS
+.DS_Store
+Thumbs.db
