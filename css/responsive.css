@@ -178,8 +178,8 @@
   .section::after { width: 220px; height: 220px; }
   .particle-canvas { opacity: 0.35; }
 
-  /* Back-to-top + chatbot launcher spacing */
-  .back-to-top { bottom: 20px; right: 20px; width: 42px; height: 42px; font-size: 1rem; }
+  /* Back-to-top + chatbot launcher spacing — above Netlify badge */
+  .back-to-top { bottom: 48px; right: 20px; width: 42px; height: 42px; font-size: 1rem; }
 }
 
 /* Small phones — fine-tune */
@@ -284,9 +284,9 @@
   .footer-socials a { width: 34px; height: 34px; font-size: 0.9rem; }
   .footer-copy { font-size: 0.78rem; }
 
-  /* Chatbot launcher — closer to edge on small phones */
-  .sxbot-launcher { right: 68px; bottom: 16px; width: 50px; height: 50px; font-size: 1.2rem; }
-  .back-to-top { bottom: 16px; right: 16px; width: 40px; height: 40px; }
+  /* Chatbot launcher — above Netlify badge on small phones */
+  .sxbot-launcher { right: 68px; bottom: 48px; width: 50px; height: 50px; font-size: 1.2rem; }
+  .back-to-top { bottom: 48px; right: 16px; width: 40px; height: 40px; }
 }
 
 /* Extra small phones */
@@ -298,15 +298,15 @@
   .visual-card { max-width: 220px; }
   .fi-3, .fi-4 { display: none; }
   .filter-btn { font-size: 0.68rem; padding: 0.25rem 0.5rem; }
-  .sxbot-launcher { right: 60px; }
+  .sxbot-launcher { right: 60px; bottom: 48px; }
 }
 
 /* Very small phones */
 @media (max-width: 320px) {
   .hero-name { font-size: 1.35rem; }
   .hero-actions .btn { font-size: 0.78rem; padding: 0.5rem 0.8rem; }
-  .sxbot-launcher { right: 52px; bottom: 14px; width: 46px; height: 46px; }
-  .back-to-top { bottom: 14px; right: 14px; width: 38px; height: 38px; }
+  .sxbot-launcher { right: 52px; bottom: 44px; width: 46px; height: 46px; }
+  .back-to-top { bottom: 44px; right: 14px; width: 38px; height: 38px; }
 }
 
 /* Landscape orientation on phones */

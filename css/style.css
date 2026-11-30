@@ -730,7 +730,7 @@ a:hover { color: var(--blue); }
 /* ===== BACK TO TOP ===== */
 .back-to-top {
   position: fixed;
-  bottom: 28px; right: 28px;
+  bottom: 56px; right: 28px;
   width: 48px; height: 48px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--blue), var(--blue-hover));
